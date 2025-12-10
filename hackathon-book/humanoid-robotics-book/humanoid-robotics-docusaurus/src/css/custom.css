@@ -1,0 +1,190 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* Custom color scheme for Hackathon Book */
+:root {
+  --ifm-color-primary: #4a6cf7; /* Hackathon blue */
+  --ifm-color-primary-dark: #3a5ae8;
+  --ifm-color-primary-darker: #3251d4;
+  --ifm-color-primary-darkest: #253da3;
+  --ifm-color-primary-light: #5e7df8;
+  --ifm-color-primary-lighter: #6d88fa;
+  --ifm-color-primary-lightest: #90a4ff;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* Additional custom colors */
+  --hackathon-accent: #ff6b35; /* Orange accent for highlights */
+  --hackathon-secondary: #1a1a2e; /* Dark blue for contrast */
+  --hackathon-background: #f8f9fa; /* Light background */
+  --hackathon-card-bg: #ffffff; /* Card background */
+}
+
+/* Dark mode adjustments for Hackathon Book */
+[data-theme='dark'] {
+  --ifm-color-primary: #5e7df8;
+  --ifm-color-primary-dark: #4a6cf7;
+  --ifm-color-primary-darker: #3a5ae8;
+  --ifm-color-primary-darkest: #253da3;
+  --ifm-color-primary-light: #6d88fa;
+  --ifm-color-primary-lighter: #90a4ff;
+  --ifm-color-primary-lightest: #b3c0ff;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  /* Dark mode custom colors */
+  --hackathon-accent: #ff8c5a; /* Lighter orange for dark mode */
+  --hackathon-secondary: #16213e; /* Dark blue for contrast */
+  --hackathon-background: #0f172a; /* Dark background */
+  --hackathon-card-bg: #1e293b; /* Dark card background */
+}
+
+/* Custom styling for Hackathon Book */
+.hero-banner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--ifm-color-primary), var(--hackathon-secondary));
+  color: white;
+}
+
+.hero__title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.hero__subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Card styling for documentation sections */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Custom styling for code blocks */
+.code-block {
+  border-left: 4px solid var(--ifm-color-primary);
+  margin: 1rem 0;
+}
+
+/* Styling for important notes and tips */
+.admonition {
+  border-radius: 8px;
+  margin: 1.5rem 0;
+}
+
+.admonition--note {
+  border-color: var(--ifm-color-primary);
+}
+
+.admonition--tip {
+  border-color: #50c878;
+}
+
+.admonition--caution {
+  border-color: #ff6b35;
+}
+
+/* Custom styling for sidebar */
+.menu {
+  font-size: 0.9rem;
+}
+
+.menu__list-item-collapsible .menu__link--sublist {
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+/* Footer customization */
+.footer {
+  background-color: var(--hackathon-secondary);
+  color: white;
+}
+
+.footer__title {
+  color: white;
+}
+
+.footer__link-item {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer__link-item:hover {
+  color: white;
+}
+
+/* Table styling */
+.markdown table {
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+}
+
+.markdown table th,
+.markdown table td {
+  padding: 0.75rem;
+  vertical-align: top;
+  border-top: 1px solid var(--ifm-table-border-color);
+}
+
+/* Navigation bar customization */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar__title {
+  font-weight: 600;
+}
+
+/* Buttons styling */
+.button {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.button--primary {
+  background-color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+}
+
+.button--primary:hover {
+  background-color: var(--ifm-color-primary-dark);
+  border-color: var(--ifm-color-primary-dark);
+}
+
+/* Custom classes for hackathon-specific content */
+.hackathon-highlight {
+  background-color: rgba(74, 108, 247, 0.1);
+  border-left: 4px solid var(--ifm-color-primary);
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.hackathon-tip {
+  background-color: rgba(80, 200, 120, 0.1);
+  border-left: 4px solid #50c878;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.hackathon-warning {
+  background-color: rgba(255, 107, 53, 0.1);
+  border-left: 4px solid var(--hackathon-accent);
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
