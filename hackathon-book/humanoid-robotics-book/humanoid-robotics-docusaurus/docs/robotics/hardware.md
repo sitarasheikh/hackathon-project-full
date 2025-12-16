@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Robotics Hardware Components and Integration
 
-Understanding hardware components and how to integrate them is crucial for successful robotics hackathon projects. This section covers essential hardware components and integration strategies.
+Understanding hardware components and how to integrate them is crucial for successful Physical AI and humanoid robotics projects. This section covers essential hardware components and integration strategies for building intelligent embodied systems.
 
 ## Common Robotics Hardware Components
 
@@ -125,22 +125,22 @@ Understanding hardware components and how to integrate them is crucial for succe
 - Log sensor data for analysis
 - Create modular test programs for individual components
 
-## Integration Timeline for Hackathons
+## Integration Timeline for Robotics Projects
 
-### Early Phase (Hours 1-6)
+### Early Development Phase
 - Verify individual components work
-- Establish basic communication
-- Test power distribution
-- Create simple control programs
+- Establish basic communication protocols
+- Test power distribution and management
+- Create simple control programs and basic functionality
 
-### Mid Phase (Hours 6-18)
+### Integration Phase
 - Integrate multiple subsystems
-- Implement basic functionality
+- Implement core functionality
 - Test sensor-actuator loops
-- Begin mechanical integration
+- Complete mechanical integration
 
-### Late Phase (Hours 18+)
+### Optimization Phase
 - Focus on reliability and robustness
-- Optimize performance
-- Prepare for demonstration
-- Implement fallback behaviors
+- Optimize performance and efficiency
+- Prepare for real-world testing
+- Implement safety and fallback behaviors

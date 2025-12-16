@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # Resources and References
 
-This section provides a curated collection of resources to support your hackathon journey, including tools, platforms, APIs, tutorials, and communities that can enhance your projects.
+This section provides a curated collection of resources to support your journey in Physical AI and humanoid robotics, including tools, platforms, frameworks, tutorials, and communities that can enhance your learning and development.
 
 ## Development Tools and Platforms
 
@@ -37,16 +37,16 @@ This section provides a curated collection of resources to support your hackatho
 
 ## APIs and Data Sources
 
-### Popular APIs for Hackathons
-- **Google Maps API**: Geolocation and mapping services
-- **OpenWeatherMap API**: Weather data and forecasts
-- **Twitter API**: Social media data and interactions
-- **GitHub API**: Repository and user data
-- **Stripe API**: Payment processing
-- **Twilio API**: SMS, voice, and video communication
-- **SendGrid API**: Email delivery service
-- **Firebase**: Backend services from Google
-- **AWS Lambda**: Serverless computing
+### Robotics and AI APIs
+- **ROS Bridge**: Web-based ROS communication
+- **OpenCV**: Computer vision and image processing
+- **TensorFlow Serving**: Model deployment and serving
+- **NVIDIA Isaac APIs**: Perception and manipulation
+- **AWS RoboMaker**: Cloud robotics services
+- **Google Cloud AI**: Vision, speech, and machine learning APIs
+- **Microsoft Cognitive Services**: AI services and APIs
+- **Firebase**: Backend services for robotics applications
+- **AWS Lambda**: Serverless computing for robotics
 - **OpenAI API**: AI and machine learning capabilities
 
 ### Open Data Sources
@@ -143,12 +143,12 @@ This section provides a curated collection of resources to support your hackatho
 - **Hashnode**: Blogging platform for developers
 - **GitHub Discussions**: Community discussions on projects
 
-### Hackathon Communities
-- **MLH (Major League Hacking)**: Hackathon league and resources
-- **Devpost**: Platform for hackathon submissions
-- **Hack Club**: High school hackathon community
-- **HackerEarth**: Programming challenges and hackathons
-- **AngelHack**: Global hackathon community
+### Robotics and AI Communities
+- **ROS Discourse**: Community forum for ROS users
+- **IEEE RAS**: Robotics and Automation Society
+- **Open Source Robotics Foundation**: ROS development community
+- **Robotics Stack Exchange**: Q&A for robotics professionals
+- **AI and Robotics Groups**: Specialized technical communities
 
 ### Local Communities
 - **Meetup**: Find local technology meetups
@@ -228,4 +228,4 @@ This section provides a curated collection of resources to support your hackatho
 - **Webinars**: Online learning events
 - **Workshops**: Hands-on learning sessions
 
-Remember to always verify the current status and terms of service for these resources, as they may change over time. Many of these platforms offer free tiers suitable for hackathon projects, but check their specific terms for usage limitations.
+Remember to always verify the current status and terms of service for these resources, as they may change over time. Many of these platforms offer free tiers suitable for educational and research projects, but check their specific terms for usage limitations.
