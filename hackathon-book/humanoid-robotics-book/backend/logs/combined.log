@@ -76,3 +76,4 @@
 {"level":"info","message":"Environment: development","service":"rag-chatbot-help-center","timestamp":"2025-12-16T18:00:25.910Z"}
 {"level":"info","message":"Request processed","method":"POST","path":"/api/chat","responseTime":"4873ms","service":"rag-chatbot-help-center","timestamp":"2025-12-16T18:01:57.363Z","totalRequests":1}
 {"activeConnections":0,"averageResponseTime":4873,"errorRate":"0.00","level":"info","message":"System metrics","service":"rag-chatbot-help-center","timestamp":"2025-12-16T18:05:21.512Z","totalErrors":0,"totalRequests":1}
+{"activeConnections":0,"averageResponseTime":4873,"errorRate":"0.00","level":"info","message":"System metrics","service":"rag-chatbot-help-center","timestamp":"2025-12-16T18:10:21.535Z","totalErrors":0,"totalRequests":1}
